@@ -10,6 +10,9 @@ This is a fork of
 doubled what it can do, and finished the original author's own to-do list along
 the way! Big thanks to elias for the groundwork; see [Credits](#credits).
 
+**Update (Dec 2026):** Thanks for all the people who downloaded! I'm a bit busy with college right now, but I'm planning a BIG rework and MASSIVE features. No spoilers, but it'll probably be in January. Honestly I didn't expect people to download the app (lol). I am aware of the bugs, and the updates should fix all of them (the ones I know of). Stay tuned, and hopefully you enjoyed More Lively!
+
+
 https://github.com/user-attachments/assets/7af38000-2557-4e41-b12e-1bf90cb0e8b1
 
 ▶ **Watch in HD on YouTube:** https://youtu.be/TSgfMyCYAcc
