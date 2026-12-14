@@ -10,8 +10,7 @@ This is a fork of
 doubled what it can do, and finished the original author's own to-do list along
 the way! Big thanks to elias for the groundwork; see [Credits](#credits).
 
-**Update (Dec 2026):** Thanks for all the people who downloaded! I'm a bit busy with college right now, but I'm planning a BIG rework and MASSIVE features. No spoilers, but it'll probably be in January. Honestly I didn't expect people to download the app (lol). I am aware of the bugs, and the updates should fix all of them (the ones I know of). Stay tuned, and hopefully you enjoyed More Lively!
-
+**Update (Dec 2026):** Thanks for all the people who downloaded! I'm a bit busy with college right now, but I'm planning a BIG rework and MASSIVE features. No spoilers, but it'll probably be in January. Honestly I didn't expect people to download the app (lol). I am aware of the bugs, and the updates should fix all of them (the ones I know of). If you are a user (or want to be one) and found bugs or have features you want to see, you can tell me [here](https://github.com/Bao6879/more-lively-audio-visualizer/issues/new?template=feedback.yml) (GitHub) or [here](https://docs.google.com/forms/d/e/1FAIpQLSfmK2rB9DtZjjcRp7BCAb1GRtWxep-E-kn2Iz3AvmcooEgp-g/viewform) (Google Forms). They're both very short. Stay tuned, and hopefully you enjoyed More Lively!
 
 https://github.com/user-attachments/assets/7af38000-2557-4e41-b12e-1bf90cb0e8b1
 
@@ -50,7 +49,7 @@ a bass/kick focus) that drives screen shake, teleport-on-beat, a full-screen
 beat flash, peak caps and fly-off streaks, and shockwaves you can shape
 (ring or line, ten different origins, adjustable thickness/duration/speed).
 
-**Warp & glitch** *(runs on the GPU)*: A beat-driven warp/pinch, RGB
+**Warp & glitch** _(runs on the GPU)_: A beat-driven warp/pinch, RGB
 split, slice glitch, and scanlines/VHS. They all share one WebGL pass, so
 stacking them doesn't cost extra.
 
@@ -58,8 +57,8 @@ stacking them doesn't cost extra.
 `images/` folder (shuffle + crossfade), or a looping video background (heavy).
 The background can react to the beat too: shake, tilt, blur pulse, zoom, in any
 combination. And there's the starfield behind everything, which can speed up on
-the beat if you want. *(Background and star beat reactions are an idea I borrowed
-from [OBLVIION](https://github.com/OBLVIION/lively-audio-visualizer-background-reaction_custom-settings), credits to them.)*
+the beat if you want. _(Background and star beat reactions are an idea I borrowed
+from [OBLVIION](https://github.com/OBLVIION/lively-audio-visualizer-background-reaction_custom-settings), credits to them.)_
 
 **Placement, motion & a center logo**: Put the visualizer anywhere on screen,
 add shake/wobble, smoothing, a constant spin, a beat pulse, auto-hide when it
@@ -92,18 +91,21 @@ Free Download / Stream: https://ncs.io/bftd
 ## Using your own images, videos & logos
 
 You can either add it directly in customize, with a second step:
+
 - Click the icon under background images to add more images (you can select multiple at the same time). Same with logos and videos.
 
 Or right-click the wallpaper and choose **Open File Location**, then:
+
 - Images go in `images/`, videos in `videos/`, logos in `logos/`.
 
 You then need to pick **Open File Location**, then run generate-playlist.bat so the dropdowns notice the new files.
+
 ## Notes:
 
 There's a **Reduce flashing** checkbox that turns off (or damps) the strobe-y
 stuff: beat flash, shake, shockwave, glitch. Rapid flashing can be a problem for
 photosensitive epilepsy, so if that's a concern for you or whoever's watching,
-leave it on. 
+leave it on.
 
 The GPU-heavy effects are labeled **(heavy)** next to their
 controls.
@@ -127,7 +129,7 @@ If you see that the visualizer is lagging noticeably, you can either shut off al
 ## Credits
 
 - Original project: [eliasfloreteng/lively-audio-visualizer](https://github.com/eliasfloreteng/lively-audio-visualizer): the circular spectrum this is built on.
-- Default [video](https://pixabay.com/videos/sunset-blender-mountains-river-3d-65182/) by _Pabliyo.
+- Default [video](https://pixabay.com/videos/sunset-blender-mountains-river-3d-65182/) by \_Pabliyo.
 - Background and starfield beat reactions: ideas from [OBLVIION](https://github.com/OBLVIION/lively-audio-visualizer-background-reaction_custom-settings).
 - [Lively Wallpaper](https://github.com/rocksdanister/lively) by rocksdanister.
 - The other images and logos came from the original project.
